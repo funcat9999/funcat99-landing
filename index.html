@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2b1021">
+  <meta name="description" content="探索 FUNCAT99 与各平台入口。">
+  <title>FUNCAT99</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"><img id="background" alt=""></div>
+  <main class="landing">
+    <header class="profile">
+      <div class="avatar-frame"><img id="avatar" src="images/avatar.webp" width="136" height="136" alt=""></div>
+      <h1 id="name">FUNCAT99</h1>
+      <p id="bio"></p>
+    </header>
+
+    <section class="welcome" aria-labelledby="headline">
+      <h2 id="headline"></h2>
+      <p id="subheadline"></p>
+    </section>
+
+    <nav aria-label="平台入口">
+      <ul class="links">
+        <li><a class="platform primary" data-platform="funcat99" aria-disabled="true">
+          <span class="icon"><img src="images/logo.webp" width="24" height="24" alt=""></span>
+          <span class="label">FUNCAT99</span>
+          <span class="status"></span>
+        </a></li>
+        <li><a class="platform" data-platform="tiktok" aria-disabled="true">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2h3a5 5 0 0 0 5 5v3a8 8 0 0 1-5-1.8V16a6 6 0 1 1-6-6h1v3.1a3 3 0 1 0 2 2.9z"/></svg></span>
+          <span class="label">TikTok</span>
+          <span class="status"></span>
+        </a></li>
+        <li><a class="platform" data-platform="instagram" aria-disabled="true">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <span class="label">Instagram</span>
+          <span class="status"></span>
+        </a></li>
+        <li><a class="platform" data-platform="telegram" aria-disabled="true">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.4 10.7c-1.3.5-1.3 1.2-.2 1.5l4.9 1.5 1.9 5.8c.2.7.5.8 1 .3l2.7-2.6 5.2 3.8c.9.6 1.5.3 1.7-.8l3.2-15.4c.3-1.3-.5-1.9-1.2-1.5ZM8 13.3l10.8-6.8c.5-.3.9-.1.5.3l-8.9 8.1-.4 3.7Z"/></svg></span>
+          <span class="label">Telegram</span>
+          <span class="status"></span>
+        </a></li>
+      </ul>
+    </nav>
+    <noscript><p class="notice">请启用 JavaScript 以加载个人资料和平台入口。</p></noscript>
+  </main>
+</body>
+</html>
