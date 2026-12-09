@@ -11,6 +11,7 @@ window.FUNCAT99_CONFIG = {
     funcat99: "",
     tiktok: "",
     instagram: "",
-    telegram: ""
+    telegram: "",
+    facebook: ""
   }
 };

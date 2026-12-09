@@ -28,10 +28,11 @@ python3 -m http.server 3000
 | `links.tiktok` | TikTok 主页网址 |
 | `links.instagram` | Instagram 主页网址 |
 | `links.telegram` | Telegram 频道或用户网址 |
+| `links.facebook` | Facebook 专页或个人主页网址 |
 
 内附猫咪头像、背景、标志和示例文案。替换图片时，可沿用原文件名，也可上传新图片后修改 `config.js` 路径。例如 `images/my-avatar.webp`。头像建议使用正方形图片。`images/logo.webp` 用于浏览器标签和 FUNCAT99 入口图标。
 
-平台字段请填写完整的 `https://` 网址，例如 `https://example.com/`。四个入口当前均为空，显示「待配置」。配置完成后，逐一验证页面跳转和返回行为。TikTok、Instagram、Facebook 内置浏览器按普通 HTTPS 链接处理，目标平台仍可能要求登录或提示在外部浏览器打开。
+平台字段请填写完整的 `https://` 网址，例如 `https://example.com/`。留空的入口显示「待配置」。配置完成后，逐一验证页面跳转和返回行为。TikTok、Instagram、Facebook 内置浏览器按普通 HTTPS 链接处理，目标平台仍可能要求登录或提示在外部浏览器打开。
 
 ## 部署到 GitHub Pages
 
@@ -68,7 +69,7 @@ python3 -m http.server 3000
    | CNAME | `www` | `OWNER.github.io` |
 
    TTL 可用默认值。将 `OWNER.github.io` 换成你的 GitHub Pages 账户主机名，值中省略协议和仓库路径。只调整对应主机名上与 Pages 冲突的停放、转发或地址记录，保留邮件所需的 MX、TXT 等记录。如果使用已经承载其他网站的根域名，可以在 Pages 填写 `links.example.com`，并单独添加 `links` 的 CNAME 指向 `OWNER.github.io`。
-4. 等待 DNS 检查通过和 GitHub 签发证书。DNS 传播和证书准备可能需要数小时。**Enforce HTTPS** 可用后勾选，并打开域名的 HTTPS 地址验证页面、图片和四个链接。
+4. 等待 DNS 检查通过和 GitHub 签发证书。DNS 传播和证书准备可能需要数小时。**Enforce HTTPS** 可用后勾选，并打开域名的 HTTPS 地址验证页面、图片和平台链接。
 
 [GitHub 自定义域名指南](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) · [GoDaddy DNS 管理](https://www.godaddy.com/help/manage-dns-records-680)
 
