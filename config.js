@@ -9,9 +9,9 @@ window.FUNCAT99_CONFIG = {
   // 填入完整的 HTTPS 网址。留空时，该入口显示「待配置」。
   links: {
     funcat99: "https://mainfun9.com/en/register?source=auth-bar",
-    tiktok: "",
-    instagram: "",
-    telegram: "",
+    tiktok: "https://www.tiktok.com/@user2773449961710?_r=1&_t=ZS-9C54Hahewb6",
+    instagram: "https://www.instagram.com/alyasofea90?lqvp=MmxpdXE4MWpxNW94",
+    telegram: "https://t.me/Fun99lllLuckyCat",
     facebook: ""
   }
 };
