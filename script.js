@@ -49,6 +49,9 @@
     if (href) {
       anchor.href = href;
       anchor.removeAttribute("aria-disabled");
+    }
+
+    if (href || anchor.dataset.platform === "facebook") {
       status.setAttribute("aria-hidden", "true");
       status.classList.add("arrow");
     } else {
