@@ -160,3 +160,10 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   .platform { transition: none; }
 }
+
+@media (max-width: 600px) {
+  .backdrop img { object-position: 88% center; }
+  .backdrop::after {
+    background: linear-gradient(180deg, rgba(32, 12, 25, .14), rgba(32, 12, 25, .42));
+  }
+}
