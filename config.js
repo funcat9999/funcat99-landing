@@ -1,7 +1,7 @@
 // 图片使用相对于 index.html 的路径，也可填写 HTTPS 图片网址。
 window.FUNCAT99_CONFIG = {
   avatar: "https://i.ibb.co/qY3SsHjQ/image.jpg",
-  background: "file:///C:/Users/Acer/Downloads/hub%E7%9A%84%E8%83%8C%E6%99%AF.webp",
+  background: "https://ibb.co/99vTZF9P",
   name: "FC99",
   bio: "Official Digital Platform",
   headline: "Official FC99",
